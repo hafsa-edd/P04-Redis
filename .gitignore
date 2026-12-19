@@ -1,0 +1,31 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets / configuration locale
+.env
+.env.*
+*.env.local
+!.env.example
+
+# Frontend
+node_modules/
+frontend/dist/
+
+# Archives 
+*.zip
+
+
+# Redis (sauvegardes locales)
+dump.rdb
+appendonlydir/
+
+# Divers
+.vscode/
+.idea/
+*.log
+*.tmp
+.DS_Store
